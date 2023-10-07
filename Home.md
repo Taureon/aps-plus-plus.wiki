@@ -4,5 +4,6 @@
 
 **Open Source Arras** (formerly and commonly known as simply **APS++**) is a powerful Arras.io server template designed to be as usable and up-to-date as possible. With a custom client and limitless potential, the only boundary to your creativity is your imagination.
 
+## [Latest releases](https://github.com/Taureon/aps-plus-plus/releases)
 ## [Frequently Asked Questions](https://github.com/Taureon/aps-plus-plus/wiki/Frequently-Asked-Questions)
 ## [Credits](https://github.com/Taureon/aps-plus-plus/wiki/Credits)
