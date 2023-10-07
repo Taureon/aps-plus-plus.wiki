@@ -7,5 +7,6 @@
 Open Source Arras is still in beta and some major issues may be present. The official releases are more stable snapshots of the beta process.
 
 ## [Latest releases](https://github.com/Taureon/aps-plus-plus/releases)
+## [File Directory](https://github.com/Taureon/aps-plus-plus/wiki/File-Directory)
 ## [Frequently Asked Questions](https://github.com/Taureon/aps-plus-plus/wiki/Frequently-Asked-Questions)
 ## [Credits](https://github.com/Taureon/aps-plus-plus/wiki/Credits)
