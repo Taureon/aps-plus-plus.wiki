@@ -1,0 +1,40 @@
+# Frequently Asked Questions
+
+## How do I set up my server?
+Here’s a tutorial for quickly setting up the server via localhost.
+1. Install [Node.js](<https://nodejs.org/en>). We'd recommend using the latest LTS version.
+2. Open a Terminal/Command Prompt window and run `npm i ws`. This will install ws and allow you to run your server on localhost.
+3. For the most stable experience, use the source code of the [latest release](<https://github.com/Taureon/aps-plus-plus/releases>). If you live on the edge or want to use the latest features, [download the latest revision of the repository](<https://github.com/Taureon/aps-plus-plus/archive/refs/heads/main.zip>).
+4. Extract the downloaded file. You'll now have a folder containing all of the files the server needs to run.
+5. Open either `run.bat` (if you're on Windows) or `run.sh` (if you're not). **If you can't install [ws](<https://www.npmjs.com/package/ws>) via the method discussed in step 2, run `console.bat` in the server folder.** A terminal window will open and (if there are no serious errors) the server will start up. Closing the window will shut down the server.
+6. Go to [localhost:3000](http://localhost:3000) in your preferred web browser.
+7. Play the game.
+
+## Why am I getting a "Windows Protected Your PC" notification?
+Because Windows doesn't like unsigned .bat files. Click "More info" and then click "Run anyway". Optionally you can [disable that notification entirely](<https://www.minitool.com/backup-tips/windows-protected-your-pc.html>).
+
+## Something weird happened and the screen's going funky!
+This usually happens because of a bug in the code somewhere. Check the files for errors and try again, or undo some recent changes.
+
+## Why is my code from my old `arras-template` based server not working?
+We've made a lot of changes to export names, like changing "`exports.bent`" to "`exports.tripleShot`", in order to make export names more immediately understandable to novices. **You will need to change your code to acommodate for those changes.**
+
+## I can’t add more than 30 upgrades to my tank!
+Tanks are limited to 30 upgrades by default. This can be increased in app.js, but there are very few situations where you actually need that much anyway.
+
+## Why doesn't the template work on Glitch?
+We have deprecated Glitch as we do not believe it offers a reliable and user-friendly experience. If you want to deploy your code to a server:
+ - Glitch - hardware from 1999
+ - Repl - slightly better but good luck trying to make it work, oh it costs money now
+ - A VPS - money but good option if you have a playerbase and youre dedicated to yourproject
+ - ngrok or localtunnel - requires your pc to be on
+
+## My code editor has red underlines and my game crashes but my code looks fine!
+> "you prob forgot a bracket, syntax error, learn js syntax, or maybe learn js basics as well"
+- @trplnr, 2023
+
+## Where is `definitions.js`?
+We've migrated definitions to `modules/definitions`. Please go there instead.
+
+## The TESTBED key isn't working!
+We changed it to `P` by default because not all keyboards have `.
