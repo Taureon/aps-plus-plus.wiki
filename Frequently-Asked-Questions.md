@@ -40,4 +40,4 @@ We've migrated definitions to `modules/definitions`. Please go there instead.
 We changed it to `P` by default because not all keyboards have `.
 
 ## Can you let players put their own images in-game?
-![](https://cdn.discordapp.com/attachments/1076295598912847982/1160999144769474763/image.png)
+[No.](https://cdn.discordapp.com/attachments/1076295598912847982/1160999144769474763/image.png)
