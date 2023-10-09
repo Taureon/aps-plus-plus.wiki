@@ -38,3 +38,6 @@ We've migrated definitions to `modules/definitions`. Please go there instead.
 
 ## The TESTBED key isn't working!
 We changed it to `P` by default because not all keyboards have `.
+
+## Can you let players put their own images in-game?
+![](https://cdn.discordapp.com/attachments/1076295598912847982/1160999144769474763/image.png)
