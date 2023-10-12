@@ -9,6 +9,7 @@ Here’s a tutorial for quickly setting up the server via localhost.
 5. Open either `run.bat` (if you're on Windows) or `run.sh` (if you're not). **If you can't install [ws](<https://www.npmjs.com/package/ws>) via the method discussed in step 2, run `console.bat` in the server folder.** A terminal window will open and (if there are no serious errors) the server will start up. Closing the window will shut down the server.
 6. Go to [localhost:3000](http://localhost:3000) in your preferred web browser.
 7. Play the game.
+
 If you encounter problems that you need help for, visit the [`#hosting-support`](https://discord.com/channels/1004907608018264094/1155097372280496270) channel on our [Discord](https://discord.gg/kvCAZfUCjy)!
 
 ## Why am I getting a "Windows Protected Your PC" notification?
