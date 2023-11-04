@@ -14,7 +14,10 @@ changelog.md
  - A markdown changelog that also appears in the main menu. Cool.
 
 app.js
- - Client-side stuff like colors and shapes.
+ - A lot of client-side stuff.
+
+gameDraw.js
+- Colors and some other stuff.
 
 index.html
  - The main menu.
