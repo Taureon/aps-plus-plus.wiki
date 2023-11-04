@@ -10,8 +10,8 @@ README.md
  - Brief information about Open Source Arras and how to set up your server. This file is optional and can be removed.
 
 ## Public (Client)
-changelog.md
- - A markdown changelog that also appears in the main menu. Cool.
+changelog.html
+ - A changelog that also appears in the main menu. Cool.
 
 app.js
  - A lot of client-side stuff.
