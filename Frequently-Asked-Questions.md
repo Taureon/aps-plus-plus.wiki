@@ -24,11 +24,11 @@ We've made a lot of changes to export names, like changing "`exports.bent`" to "
 ## I can’t add more than 30 upgrades to my tank!
 Tanks are limited to 30 upgrades by default. This can be increased in app.js, but there are very few situations where you actually need that much anyway.
 
-## Why doesn't the template work on Glitch?
-We have deprecated Glitch as we do not believe it offers a reliable and user-friendly experience. If you want to deploy your code to a server:
+## What hosting options are available?
+This comparison is somewhat snarky and wasn't made by a developer. Please take it with a grain of salt.
  - Glitch - hardware from 1999
- - Repl - slightly better but good luck trying to make it work, oh it costs money now
- - A VPS - money but good option if you have a playerbase and youre dedicated to yourproject
+ - Repl/Heroku - slightly better but good luck trying to make it work, oh it costs money now
+ - A VPS - money but good option if you have a playerbase and youre dedicated to your project
  - ngrok or localtunnel - requires your pc to be on
 
 ## My code editor has red underlines and my game crashes but my code looks fine!
