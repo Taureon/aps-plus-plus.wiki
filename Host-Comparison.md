@@ -8,6 +8,7 @@ This page is WIP, pros/cons are not done yet.
 * Free, certain features cost $8/month
 ### Pros
 ### Cons
+* Has a stigma in the community
 
 ## [Replit](https://replit.com/)
 ### [Pricing](https://replit.com/pricing)
