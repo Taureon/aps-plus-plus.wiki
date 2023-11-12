@@ -12,6 +12,11 @@ Here’s a tutorial for quickly setting up the server via localhost.
 
 If you encounter problems that you need help for, visit the [`#hosting-support`](https://discord.com/channels/1004907608018264094/1155097372280496270) channel on our [Discord](https://discord.gg/kvCAZfUCjy)!
 
+## Why am I getting a "Windows Firewall has blocked some features of this app" notification?
+Running the server makes a server that can be connected to.
+With that popup, windows is asking if that server should be able to communicated on networks beyond your computer.
+If you want your server to be accessible by opening it to LAN or by port forwarding, you should allow it.
+
 ## Why am I getting a "Windows Protected Your PC" notification?
 Because Windows doesn't like unsigned .bat files. Click "More info" and then click "Run anyway". Optionally you can [disable that notification entirely](<https://www.minitool.com/backup-tips/windows-protected-your-pc.html>).
 
