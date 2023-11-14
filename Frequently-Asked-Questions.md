@@ -7,7 +7,7 @@ Here’s a tutorial for quickly setting up the server via localhost.
 3. For the most stable experience, use the source code of the [latest release](<https://github.com/Taureon/aps-plus-plus/releases>). If you live on the edge or want to use the latest features, [download the latest revision of the repository](<https://github.com/Taureon/aps-plus-plus/archive/refs/heads/main.zip>).
 4. Extract the downloaded file. You'll now have a folder containing all of the files the server needs to run.
 5. Open either `run.bat` (if you're on Windows) or `run.sh` (if you're not). A terminal window will open and (if there are no serious errors) the server will start up. Closing the window will shut down the server.
-6. Go to [localhost:3000](http://localhost:3000) in your preferred web browser.
+6. Go to [localhost:26301](http://localhost:26301) in your preferred web browser.
 7. Play the game.
 
 If you encounter problems that you need help for, visit the [`#hosting-support`](https://discord.com/channels/1004907608018264094/1155097372280496270) channel on our [Discord](https://discord.gg/kvCAZfUCjy)!
