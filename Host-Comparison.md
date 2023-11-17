@@ -11,7 +11,7 @@ This page is WIP, pros/cons are not done yet.
 
 ## [Replit](https://replit.com/)
 ### [Pricing](https://replit.com/pricing)
-* Free, with higher tiers available
+* Paid starting from January 1st 2024
 ### Pros
 ### Cons
 
