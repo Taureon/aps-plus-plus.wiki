@@ -24,7 +24,9 @@ Because Windows doesn't like unsigned .bat files. Click "More info" and then cli
 This usually happens because of a bug in the code somewhere. Check the files for errors and try again, or undo some recent changes.
 
 ## Why is my code from my old `arras-template` based server not working?
-We've made a lot of changes to export names, like changing "`exports.bent`" to "`exports.tripleShot`", in order to make export names more immediately understandable to novices. **You will need to change your code to acommodate for those changes.**
+We've made a lot of changes to export names, like changing `exports.bent` to `exports.tripleShot`, in order to make export names more immediately understandable to novices. We've also changed a few more minor things, most notably `PARENT: [exports.genericTank]` to `PARENT: "genericTank"`.
+
+**You _will_ need to change your code to accommodate for these changes!**
 
 ## I can’t add more than 30 upgrades to my tank!
 Tanks are limited to 30 upgrades by default. This can be increased in app.js, but there are very few situations where you actually need that much anyway.
