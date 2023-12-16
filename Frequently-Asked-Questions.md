@@ -33,10 +33,9 @@ Tanks are limited to 30 upgrades by default. This can be increased in app.js, bu
 
 ## What hosting options are available?
 This comparison is somewhat snarky and wasn't made by a developer. Please take it with a grain of salt.
- - Glitch - hardware from 1999
- - Repl/Heroku - slightly better but good luck trying to make it work, oh it costs money now
- - A VPS - money but good option if you have a playerbase and youre dedicated to your project
- - ngrok or localtunnel - requires your pc to be on
+ - [Glitch](https://glitch.com/), [Replit](https://replit.com/) or [Heroku](https://heroku.com/) - Hardware from 1950
+ - A VPS - money but good option if you have a playerbase and you're dedicated to your project
+ - [Cloudflare' Quick Tunnels](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/trycloudflare/), ngrok or localtunnel - requires your pc to be on
 
 ## My code editor has red underlines and my game crashes but my code looks fine!
 > "you prob forgot a bracket, syntax error, learn js syntax, or maybe learn js basics as well"
