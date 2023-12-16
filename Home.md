@@ -1,6 +1,6 @@
 # Open Source Arras
 
-![Main Banner](https://media.discordapp.net/attachments/1119765964108607608/1144581116100083762/Main_Banner.png?width=700&height=210)
+![Header](https://github.com/Taureon/aps-plus-plus/assets/93544652/de09aae0-999b-48db-8a0d-d74e5ea656d9)
 
 **Open Source Arras** (formerly and commonly known as simply **APS++**) is a powerful Arras.io server template designed to be as usable and up-to-date as possible. With a custom client and limitless potential, the only boundary to your creativity is your imagination.
 
