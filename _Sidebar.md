@@ -1,0 +1,6 @@
+- [[Wiki home|Home]]
+- [Permissions](./Permissions)
+- [Latest releases](../releases)
+- [File Directory](./File-Directory)
+- [Frequently Asked Questions](./Frequently-Asked-Questions)
+- [Credits](./Credits)
