@@ -26,7 +26,7 @@
 - Woomy man
 ## Penta0101 & FrozenEarth
 - [The original base for aps-template](https://glitch.com/edit/#!/arras-template-completed2)
-## @Zenphia, @Taureon, @TOOTHLESS_SPECIAL, @frostbvte, @trplnr
+## @Zenphia, @Taureon, @toothless_special, @frostbvte, @trplnr
 - Main developers of Open Source Arras
 ## @Dogeiscut
 - Former developer of Open Source Arras
