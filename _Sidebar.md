@@ -3,4 +3,5 @@
 - [Latest releases](../releases)
 - [File Directory](./File-Directory)
 - [Frequently Asked Questions](./Frequently-Asked-Questions)
+- [Weapon Positions](./Weapon-Positions)
 - [Credits](./Credits)
