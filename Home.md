@@ -1,5 +1,3 @@
 ![Header](https://github.com/Taureon/aps-plus-plus/assets/93544652/de09aae0-999b-48db-8a0d-d74e5ea656d9)
 
-**Open Source Arras** is a powerful Arras.io server template designed to be as usable and feature-rich as possible. With a custom client and limitless potential, the only boundary to your creativity is your imagination.
-
 **Open Source Arras is still in beta and some major issues may be present. The official releases are more stable snapshots of the beta process.**
