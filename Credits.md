@@ -26,10 +26,8 @@
 - Woomy man
 ## Penta0101 & FrozenEarth
 - [The original base for aps-template](https://glitch.com/edit/#!/arras-template-completed2)
-## @Zenphia, @Taureon, @toothless_special, @frostbvte, @trplnr
+## Zephi, Taureon, Dogeiscut, Toothless, Frostbyte, Trioplane
 - Main developers of Open Source Arras
-## @Dogeiscut
-- Former developer of Open Source Arras
 ## CX and damocles
 - Main devs of Arras.io
 - Inspiration for the second circle of hell
