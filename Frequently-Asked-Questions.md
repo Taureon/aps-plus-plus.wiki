@@ -10,15 +10,13 @@ Here’s a tutorial for quickly setting up the server via localhost.
 6. Go to [localhost:26301](http://localhost:26301) in your preferred web browser.
 7. Play the game.
 
-If you encounter problems that you need help for, visit the [`#hosting-support`](https://discord.com/channels/1004907608018264094/1155097372280496270) channel on our [Discord](https://discord.gg/kvCAZfUCjy)!
+If you encounter problems that you need help for, visit the [`#hosting-support`](https://discord.com/channels/1004907608018264094/1155097372280496270) channel on our [Discord Server](https://discord.gg/kvCAZfUCjy)!
 
 ## I'm getting an error message that says `Cannot find module 'ws'`!
-You haven't installed ws. Do so by running the `npm i ws` command.
+You haven't installed ws. Do so by running the command `npm i ws`.
 
 ## Why am I getting a "Windows Firewall has blocked some features of this app" notification?
-Running the server makes a server that can be connected to.
-With that popup, windows is asking if that server should be able to communicated on networks beyond your computer.
-If you want your server to be accessible by opening it to LAN or by port forwarding, you should allow it.
+Running the server makes a server that can be connected to. Windows is asking if that server should be able to communicated on networks beyond your computer. If you want your server to be accessible by opening it to LAN or by port forwarding, you should allow it.
 
 ## Why am I getting a "Windows Protected Your PC" notification?
 Because Windows doesn't like unsigned .bat files. Click "More info" and then click "Run anyway". Optionally you can [disable that notification entirely](<https://www.minitool.com/backup-tips/windows-protected-your-pc.html>).
@@ -51,4 +49,4 @@ We've migrated definitions to `modules/definitions`. Please go there instead.
 We changed it to `P` by default because not all keyboards have `.
 
 ## Can you let players put their own images in-game?
-[Team Fortress 2 has a similar feature](https://wiki.teamfortress.com/wiki/Sprays) and [here is how a friend of the head Developer described a screenshot of a wall with sprays on it.](https://cdn.discordapp.com/attachments/1076295598912847982/1160999144769474763/image.png)
+No.
