@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## How do I set up my server?
 Here’s a tutorial for quickly setting up the server via localhost.
 1. Install [Node.js](<https://nodejs.org/en>). We'd recommend using the latest LTS version.
