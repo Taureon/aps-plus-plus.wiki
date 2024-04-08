@@ -1,5 +1,4 @@
 - [[Wiki home|Home]]
-- [Permissions](./Permissions)
 - [Latest releases](../releases)
 - [File directory](./File-directory)
 - [Frequently asked Questions](./Frequently-Asked-Questions)
