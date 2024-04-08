@@ -14,7 +14,7 @@ If you encounter problems that you need help for, visit the [`#hosting-support`]
 You haven't installed ws. Do so by running the command `npm i ws`.
 
 ## Why am I getting a "Windows Firewall has blocked some features of this app" notification?
-Running the server makes a server that can be connected to. Windows is asking if that server should be able to communicated on networks beyond your computer. If you want your server to be accessible by opening it to LAN or by port forwarding, you should allow it.
+Running the server makes a server that can be connected to. Windows is asking if that server should be able to communicate on networks beyond your computer. If you want your server to be accessible by opening it to LAN or by port forwarding, you should allow it.
 
 ## Why am I getting a "Windows Protected Your PC" notification?
 Because Windows doesn't like unsigned .bat files. Click "More info" and then click "Run anyway". Optionally you can [disable that notification entirely](<https://www.minitool.com/backup-tips/windows-protected-your-pc.html>).
