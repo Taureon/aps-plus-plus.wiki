@@ -42,7 +42,7 @@ This comparison is somewhat snarky and wasn't made by a developer. Please take i
 We've migrated definitions to `modules/definitions`. Please go there instead.
 
 ## The TESTBED key isn't working!
-We changed it to `P` by default because not all keyboards have `.
+We changed it to `P` by default because not all keyboards have ` ̀`.
 
 ## Can you let players put their own images in-game?
 No.
