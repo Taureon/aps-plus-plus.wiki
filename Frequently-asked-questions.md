@@ -4,7 +4,7 @@ Here’s a tutorial for quickly setting up the server via localhost.
 2. **Open a Terminal/Command Prompt window and run `npm i ws`. This will install ws and allow you to run your server on localhost. If there is an error, go to the `/server/` folder and run (by doubleclicking) `console.bat` and then re-enter the command.** (this entire step has been bolded because some people forget it for some reason)
 3. For the most stable experience, use the source code of the [latest release](<https://github.com/Taureon/aps-plus-plus/releases>). If you live on the edge or want to use the latest features, [download the latest revision of the repository](<https://github.com/Taureon/aps-plus-plus/archive/refs/heads/main.zip>).
 4. Extract the downloaded file. You'll now have a folder containing all of the files the server needs to run.
-5. Open either `run.bat` (if you're on Windows) or `run.sh` (if you're not). A terminal window will open and (if there are no serious errors) the server will start up. Closing the window will shut down the server.
+5. Open either `run.bat` (if you're using Windows) or `run.sh` (if you're not). A terminal window will open and (if there are no serious errors) the server will start up. Closing the window will shut down the server.
 6. Go to [localhost:26301](http://localhost:26301) in your preferred web browser.
 7. Play the game.
 
@@ -23,9 +23,7 @@ Because Windows doesn't like unsigned .bat files. Click "More info" and then cli
 This usually happens because of a bug in the code somewhere. Check the files for errors and try again, or undo some recent changes.
 
 ## Why is my code from my old `arras-template` based server not working?
-We've made a lot of changes to export names, like changing `exports.bent` to `exports.tripleShot`, in order to make export names more immediately understandable to novices. We've also changed a few more minor things, most notably `PARENT: [exports.genericTank]` to `PARENT: "genericTank"`.
-
-**You _will_ need to change your code to accommodate for these changes!**
+A lot of changes have been made to things like export/guntype names in order to make them immediately understandable to novices. **You _will_ need to change your code to accommodate for these changes!**
 
 ## I can’t add more than 30 upgrades to my tank!
 Tanks are limited to 30 upgrades by default. This can be increased in app.js, but there are very few situations where you actually need that much anyway.
