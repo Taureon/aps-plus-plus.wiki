@@ -17,7 +17,7 @@ You haven't installed ws. Do so by running the command `npm i ws`.
 Running the server makes a server that can be connected to. Windows is asking if that server should be able to communicate on networks beyond your computer. If you want your server to be accessible by opening it to LAN or by port forwarding, you should allow it.
 
 ## Why am I getting a "Windows Protected Your PC" notification?
-Because Windows doesn't like unsigned .bat files. Click "More info" and then click "Run anyway". Optionally you can [disable that notification entirely](<https://www.minitool.com/backup-tips/windows-protected-your-pc.html>).
+Because Windows doesn't like unsigned .bat files. Click "More info" and then click "Run anyway". Optionally you can [disable that notification entirely](<https://betanews.com/2021/05/04/how-to-bypass-windows-protected-your-pc-message-in-windows-10/>).
 
 ## Something weird happened and the screen's going funky!
 This usually happens because of a bug in the code somewhere. Check the files for errors and try again, or undo some recent changes.
