@@ -1,4 +1,3 @@
-# File directory
 This page is due for an overhaul. Please help expand it!
 
 ## Root
