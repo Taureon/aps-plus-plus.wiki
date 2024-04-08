@@ -1,6 +1,6 @@
 - [[Wiki home|Home]]
 - [Latest releases](../releases)
 - [File directory](./File-directory)
-- [Frequently asked Questions](./Frequently-Asked-Questions)
+- [Frequently asked Questions](./Frequently-asked-Questions)
 - [Weapon positions](./Weapon-Positions)
 - [Credits](./Credits)
