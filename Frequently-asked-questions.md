@@ -22,6 +22,9 @@ Because Windows doesn't like unsigned .bat files. Click "More info" and then cli
 ## Something weird happened and the screen's going funky!
 This usually happens because of a bug in the code somewhere. Check the files for errors and try again, or undo some recent changes.
 
+## The client is always on 'Connecting...'!
+Your `host` Configuration Variable is wrong, update it and it may work.
+
 ## Why is my code from my old `arras-template` based server not working?
 A lot of changes have been made to things like export/guntype names in order to make them immediately understandable to novices. **You _will_ need to change your code to accommodate for these changes!**
 
