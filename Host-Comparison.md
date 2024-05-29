@@ -10,12 +10,12 @@ This page is WIP, pros/cons are not done yet.
 
 ## [Replit](https://replit.com/)
 ### [Pricing](https://replit.com/pricing)
-* Paid starting from January 1st 2024
+* From $10/month with limited free tier
 ### Pros
 ### Cons
 
 ## [Heroku](https://www.heroku.com/)
 ### [Pricing](https://www.heroku.com/pricing)
-* Paid, from $5/month
+* From $5/month
 ### Pros
 ### Cons
