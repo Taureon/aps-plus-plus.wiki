@@ -1,4 +1,3 @@
-# Open Source Arras Host Comparison [WIP!]
 If you can't or won't run Open Source Arras via localhost, you can always have a host run the server for you.
 
 This page is WIP, pros/cons are not done yet.
